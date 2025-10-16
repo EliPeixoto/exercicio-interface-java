@@ -1,6 +1,6 @@
-package com.elipeixoto.praticandoInterface.exercicios.ImplementandoFormasLogin.interfaces.impl;
+package exercicios.ImplementandoFormasLogin.impl;
 
-import com.elipeixoto.praticandoInterface.exercicios.ImplementandoFormasLogin.interfaces.AcessoAuthInterface;
+import com.elipeixoto.praticandoInterface.exercicios.implementando_formas_login.AcessoAuthInterface;
 
 public class LoginStringEspecificaImpl implements AcessoAuthInterface {
 

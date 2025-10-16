@@ -1,4 +1,4 @@
-package com.elipeixoto.praticandoInterface.exercicios.ImplementandoFormasLogin.interfaces;
+package com.elipeixoto.praticandoInterface.exercicios.implementando_formas_login;
 
 public interface AcessoAuthInterface {
 

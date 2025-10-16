@@ -1,7 +1,7 @@
 package com.elipeixoto.praticandoInterface;
 
-import com.elipeixoto.praticandoInterface.exercicios.ImplementandoFormasLogin.interfaces.impl.LoginCredenciaisiguaisImpl;
-import com.elipeixoto.praticandoInterface.exercicios.ImplementandoFormasLogin.interfaces.impl.LoginStringEspecificaImpl;
+import com.elipeixoto.praticandoInterface.diamond_problem.impl.ChildrenImpl;
+import com.elipeixoto.praticandoInterface.exercicios.implementando_formas_login.impl.LoginCredenciaisiguaisImpl;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
@@ -15,9 +15,15 @@ public class InterfaceApplication {
 
 
         System.out.println("-------> LOGIN 2");
-        LoginStringEspecificaImpl login2 = new LoginStringEspecificaImpl();
-        System.out.println(login2.login("user", "pass"))
-        ;
+        exercicios.ImplementandoFormasLogin.impl.LoginStringEspecificaImpl login2 = new exercicios.ImplementandoFormasLogin.impl.LoginStringEspecificaImpl();
+        System.out.println(login2.login("user", "pass"));
+
+
+        System.out.println("------------------------------------------------------------------");
+        System.out.println(" ------------------------ Diamond Problem -------------------------");
+
+        ChildrenImpl children = new ChildrenImpl();
+        System.out.println(children.upper("Eliane!!"));
 
 
     }
